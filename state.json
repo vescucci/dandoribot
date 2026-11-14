@@ -204,6 +204,10 @@
     "2026-11-08": {
       "post_id": "21",
       "status": "posted"
+    },
+    "2026-11-14": {
+      "post_id": "27",
+      "status": "posted"
     }
   },
   "history": [
@@ -620,17 +624,19 @@
       "uris": [
         "at://did:plc:l7izcffzzigssf3ivpe6bv3x/app.bsky.feed.post/3mzsyabekko24"
       ]
+    },
+    {
+      "at": "2026-11-14T22:22:26.279842+00:00",
+      "post_id": "27",
+      "status": "posted",
+      "uris": [
+        "at://did:plc:l7izcffzzigssf3ivpe6bv3x/app.bsky.feed.post/3n2cjxg23t725"
+      ]
     }
   ],
-  "last_post_id": "21",
+  "last_post_id": "27",
   "quarantined": {},
-  "reservation": {
-    "attempts": [],
-    "date_selected": "2026-11-14",
-    "fingerprint": "d6df6258138364430a37d68d90fdbf86d386fff2c1aa8dd710a21195b2ff9b46",
-    "post_id": "27",
-    "target_hour": 13
-  },
+  "reservation": null,
   "used_ids": [
     "1",
     "10",
@@ -645,6 +651,7 @@
     "24",
     "25",
     "26",
+    "27",
     "28",
     "29",
     "3",
