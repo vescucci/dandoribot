@@ -216,6 +216,10 @@
     "2026-12-04": {
       "post_id": "53",
       "status": "posted"
+    },
+    "2026-12-17": {
+      "post_id": "49",
+      "status": "posted"
     }
   },
   "history": [
@@ -656,9 +660,17 @@
       "uris": [
         "at://did:plc:l7izcffzzigssf3ivpe6bv3x/app.bsky.feed.post/3n3tfkkgoaw2a"
       ]
+    },
+    {
+      "at": "2026-12-17T17:54:56.017358+00:00",
+      "post_id": "49",
+      "status": "posted",
+      "uris": [
+        "at://did:plc:l7izcffzzigssf3ivpe6bv3x/app.bsky.feed.post/3n4v2fhjrcx2h"
+      ]
     }
   ],
-  "last_post_id": "53",
+  "last_post_id": "49",
   "quarantined": {},
   "reservation": null,
   "used_ids": [
@@ -691,6 +703,7 @@
     "42",
     "45",
     "48",
+    "49",
     "50",
     "52",
     "53",
