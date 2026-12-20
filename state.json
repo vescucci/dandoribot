@@ -696,7 +696,13 @@
   ],
   "last_post_id": "37",
   "quarantined": {},
-  "reservation": null,
+  "reservation": {
+    "attempts": [],
+    "date_selected": "2026-12-20",
+    "fingerprint": "801a487deff49e929d5e171489a016016d13779f63845259c99b79792c220f9c",
+    "post_id": "16",
+    "target_hour": 13
+  },
   "used_ids": [
     "1",
     "10",
